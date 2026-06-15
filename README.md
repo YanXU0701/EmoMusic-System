@@ -1,10 +1,10 @@
-#EmoMusic-System
-An end-to-end system that generates mood-matching BGM from user hums.
+# EmoMusic-System
+An end-to-end system that generates mood-matching background music (BGM) from user vocal hums.
 
-##What it dose
-Takes a user`s hum,recognizes its emotion,and creates matching background music.
+## What it does
+This system takes a user's hum audio, identifies its emotional tone, and generates matching background music automatically.
 
-##Tech stack
--Python
--Librosa(audio processing)
--ML/DL(planned)
+## Tech Stack
+- Python
+- Librosa (audio signal processing)
+- ML / Deep Learning (under development)
